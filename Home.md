@@ -9,7 +9,8 @@ Finding matching pairs of brackets (e.g. (), [], {}, <>) has some special effect
 
 When the player hovers the mouse over a single character, only that character is highlighted. If the player hovers over a character that belongs to a whole word, the whole word is highlighted. If the character is part of a matching pair of brackets, the entire selection is highlighted.
 
-![Hacking minigame screenshot from Fallout 3](https://static.wikia.nocookie.net/fallout/images/7/74/Terminal.jpg/revision/latest?cb=20170919035537)
+![Hacking minigame screenshot from Fallout 4](https://oyster.ignimgs.com/mediawiki/apis.ign.com/fallout-4/d/d3/TerminalHacking.png?width=1920)
+*Hacking minigame screenshot from Fallout 4*
 
 ## Generating and displaying the Text
 The words are somewhat, but not completely, randomly interspersed between the other characters. The words appear somewhat evenly distributed and must have at least one other character in between them.
