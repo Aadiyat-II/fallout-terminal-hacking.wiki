@@ -10,6 +10,7 @@ Finding matching pairs of brackets (e.g. (), [], {}, <>) has some special effect
 When the player hovers the mouse over a single character, only that character is highlighted. If the player hovers over a character that belongs to a whole word, the whole word is highlighted. If the character is part of a matching pair of brackets, the entire selection is highlighted.
 
 ![Hacking minigame screenshot from Fallout 4](https://i.pinimg.com/736x/39/d7/22/39d7220b064462be5c335638a8d933ff.jpg)
+
 *Hacking minigame screenshot from Fallout 4*
 
 ## Generating and displaying the Text
